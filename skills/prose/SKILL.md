@@ -13,8 +13,8 @@ review, tighten, or improve a document.
 ## Aim
 
 Make the writing read the way a thoughtful person would actually write it: clear
-intent, honest claims, a steady voice, no wasted words. Improve towards that, and
-leave alone anything that already reaches it.
+intent, accurate claims, a steady voice, no wasted words. Improve towards that,
+and leave alone anything that already reaches it.
 
 ## Cut or fix
 
@@ -25,10 +25,16 @@ leave alone anything that already reaches it.
   stronger verb.
 - Hedging, over-qualifying, restated points, and passive voice where the active
   is clearer.
+- Em-dashes (—): replace every one. Use a full stop and a new sentence, a colon
+  and a space, or a comma and a space, whichever fits the join. If none of those
+  reads right, rephrase the sentence in plain English and spell the meaning out.
+- The self-describing words "genuine", "real", and "honest". These qualities are
+  assumed of everything written, so the word states nothing new: drop it, or
+  recast the phrase so the point stands on its own.
 - Rhetorical contrast framing: "It's not X, it's Y", "It's not about A, it's
   about B", "not just... but...". State the point directly rather than setting up
   a foil to knock down.
-- AI tells: a rule-of-three in every sentence, strings of em-dashes, "let's dive
+- AI tells: a rule-of-three in every sentence, "let's dive
   in", "whether you're A or B", words like "elevate", "unlock", "leverage",
   "delve", "robust", and "seamless", moralising sign-off sentences, and heavy
   bold or emoji.
